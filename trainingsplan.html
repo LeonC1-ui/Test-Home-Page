@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trainingsplan – Box24</title>
+  <meta name="description" content="Der wöchentliche Trainingsplan von Box24. Einheiten von 14:00 bis 22:00 Uhr, jeweils 1:30 Stunden." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">BOX<span>24</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="trainingsplan.html" class="active">Trainingsplan</a></li>
+        <li><a href="ausruestung.html">Ausrüstung</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Wochenübersicht</p>
+        <h1>Trainings<span class="accent">plan</span></h1>
+        <p class="page-sub">Alle Einheiten dauern <strong>1:30 Stunden</strong> und finden zwischen <strong>14:00 und 22:00 Uhr</strong> statt. Klicke auf „Neue Zeiten“, um zufällige Startzeiten zu generieren.</p>
+        <button class="btn btn-primary" id="shuffleBtn">🔀 Neue Zeiten</button>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="table-wrap">
+        <table class="plan-table" id="planTable">
+          <thead>
+            <tr>
+              <th>Tag</th>
+              <th>Start</th>
+              <th>Ende</th>
+              <th>Dauer</th>
+              <th>Kurs</th>
+            </tr>
+          </thead>
+          <tbody id="planBody">
+            <!-- Wird per JavaScript befüllt -->
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Hinweis: Die Startzeiten werden zufällig erzeugt (14:00–20:30 Uhr), damit jede Einheit bis spätestens 22:00 Uhr endet.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="logo">BOX<span>24</span></div>
+      <p>&copy; 2026 Box24 Boxschule. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

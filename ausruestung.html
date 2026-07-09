@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ausrüstung – Box24</title>
+  <meta name="description" content="Ausrüstungs-Übersicht für dein Training bei Box24: Boxbandagen, Handschuhe, Wasser, Handtuch und Sportschuhe." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">BOX<span>24</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="trainingsplan.html">Trainingsplan</a></li>
+        <li><a href="ausruestung.html" class="active">Ausrüstung</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Overview</p>
+        <h1>Deine <span class="accent">Ausrüstung</span></h1>
+        <p class="page-sub">Das solltest du zu jedem Training mitbringen. Hake ab, was du schon eingepackt hast!</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="gear-grid">
+        <label class="gear-card">
+          <input type="checkbox" class="gear-check" />
+          <span class="gear-icon">🥊</span>
+          <span class="gear-name">Boxbandagen (Wraps)</span>
+          <span class="gear-desc">Schützen deine Handgelenke und Knöchel bei jedem Schlag.</span>
+        </label>
+        <label class="gear-card">
+          <input type="checkbox" class="gear-check" />
+          <span class="gear-icon">🧤</span>
+          <span class="gear-name">Handschuhe</span>
+          <span class="gear-desc">Boxhandschuhe für Sparring und Sacktraining – gut sitzend.</span>
+        </label>
+        <label class="gear-card">
+          <input type="checkbox" class="gear-check" />
+          <span class="gear-icon">💧</span>
+          <span class="gear-name">Wasser</span>
+          <span class="gear-desc">Genug zu trinken für die intensiven 1:30 Stunden Einheiten.</span>
+        </label>
+        <label class="gear-card">
+          <input type="checkbox" class="gear-check" />
+          <span class="gear-icon">🧻</span>
+          <span class="gear-name">Handtuch</span>
+          <span class="gear-desc">Für den Schweiß und die Erfrischung nach dem Training.</span>
+        </label>
+        <label class="gear-card">
+          <input type="checkbox" class="gear-check" />
+          <span class="gear-icon">👟</span>
+          <span class="gear-name">Sportschuhe</span>
+          <span class="gear-desc">Leichte Schuhe mit gutem Halt für Beinarbeit und Footwork.</span>
+        </label>
+      </div>
+
+      <div class="checklist-status">
+        <p id="gearStatus">0 von 5 eingepackt</p>
+        <div class="progress"><div class="progress-bar" id="gearProgress"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="logo">BOX<span>24</span></div>
+      <p>&copy; 2026 Box24 Boxschule. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
